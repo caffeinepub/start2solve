@@ -1,0 +1,155 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Light mode - Premium Blue/Purple theme */
+        --background: 0.98 0.01 240;
+        --foreground: 0.15 0.02 240;
+        --card: 1 0 0;
+        --card-foreground: 0.15 0.02 240;
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0.02 240;
+        --primary: 0.55 0.18 260;
+        --primary-foreground: 1 0 0;
+        --secondary: 0.92 0.02 240;
+        --secondary-foreground: 0.15 0.02 240;
+        --muted: 0.94 0.01 240;
+        --muted-foreground: 0.50 0.02 240;
+        --accent: 0.90 0.03 260;
+        --accent-foreground: 0.15 0.02 240;
+        --destructive: 0.58 0.24 27;
+        --destructive-foreground: 1 0 0;
+        --border: 0.88 0.01 240;
+        --input: 0.88 0.01 240;
+        --ring: 0.55 0.18 260;
+        --chart-1: 0.65 0.22 260;
+        --chart-2: 0.60 0.18 280;
+        --chart-3: 0.55 0.15 300;
+        --chart-4: 0.70 0.20 240;
+        --chart-5: 0.75 0.18 220;
+    }
+
+    .dark {
+        /* Dark mode - Deep Blue/Purple with high contrast */
+        --background: 0.12 0.03 240;
+        --foreground: 0.98 0.01 240;
+        --card: 0.18 0.04 240;
+        --card-foreground: 0.98 0.01 240;
+        --popover: 0.16 0.04 240;
+        --popover-foreground: 0.98 0.01 240;
+        --primary: 0.65 0.22 260;
+        --primary-foreground: 0.98 0.01 240;
+        --secondary: 0.25 0.05 240;
+        --secondary-foreground: 0.98 0.01 240;
+        --muted: 0.22 0.04 240;
+        --muted-foreground: 0.65 0.02 240;
+        --accent: 0.30 0.08 270;
+        --accent-foreground: 0.98 0.01 240;
+        --destructive: 0.60 0.25 27;
+        --destructive-foreground: 0.98 0.01 240;
+        --border: 0.25 0.05 240;
+        --input: 0.25 0.05 240;
+        --ring: 0.65 0.22 260;
+        --chart-1: 0.55 0.24 260;
+        --chart-2: 0.65 0.20 280;
+        --chart-3: 0.70 0.18 300;
+        --chart-4: 0.60 0.22 240;
+        --chart-5: 0.75 0.20 220;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}
+
+@layer utilities {
+    /* Smooth scroll behavior */
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* Perspective for 3D transforms */
+    .perspective-1000 {
+        perspective: 1000px;
+    }
+
+    /* 3D transform styles */
+    .transform-style-3d {
+        transform-style: preserve-3d;
+    }
+
+    .backface-hidden {
+        backface-visibility: hidden;
+    }
+
+    .rotate-y-180 {
+        transform: rotateY(180deg);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes ripple {
+        to {
+            width: 500px;
+            height: 500px;
+            opacity: 0;
+            transform: translate(-50%, -50%);
+        }
+    }
+
+    .animate-fadeIn {
+        animation: fadeIn 0.5s ease-out;
+    }
+
+    .animate-ripple {
+        animation: ripple 0.6s ease-out;
+    }
+
+    /* Gradient text */
+    .gradient-text {
+        background: linear-gradient(to right, rgb(37 99 235), rgb(147 51 234));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+        width: 10px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: oklch(var(--background));
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: oklch(var(--primary) / 0.3);
+        border-radius: 9999px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: oklch(var(--primary) / 0.5);
+    }
+}
+
+/* Font imports */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap');

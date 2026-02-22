@@ -1,0 +1,512 @@
+{
+  "kind": "build_request",
+  "title": "Build premium AI company website with 3D visuals and lead generation",
+  "projectName": "Start2Solve",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create sticky header/navigation component with Start2Solve logo, navigation links (Home, Services, Products, About, Contact), and primary CTA button. Must remain fixed at top during scroll with subtle background blur effect.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Sticky Header/Nav (logo, links, CTA button)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Header remains fixed at top during page scroll",
+        "Logo displays on left side",
+        "Navigation links route to correct pages",
+        "CTA button prominently displayed on right",
+        "Background blur effect applied on scroll"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement 3D Hero Section on Home page using Three.js/React Three Fiber featuring futuristic AI neural network or floating devices scene. Include headline, subheadline, and two CTAs ('Book a Call' and 'Get Started'). Must have fallback for low-end mobile devices.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "3D Hero Section (must be visually impressive)",
+          "3D scene: futuristic AI / neural network / floating devices vibe (WebGL/Three.js or Spline)",
+          "Must have fallback on low-end mobile"
+        ]
+      },
+      "acceptanceCriteria": [
+        "3D scene renders with futuristic AI/neural network visual theme",
+        "Hero displays headline and subheadline text",
+        "Two CTA buttons present: 'Book a Call' and 'Get Started'",
+        "Mobile devices show simplified or static fallback version",
+        "Scene loads efficiently without blocking page render"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create Services Overview section on Home page with 4 service cards: Website Development, Mobile App Development, AI Tool Development, and Custom Software Solutions. Each card must have hover elevation and tilt effects.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Services Overview (4 cards)",
+          "Hover elevation, subtle tilt on cards"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Four service cards displayed in grid layout",
+        "Each card shows service name and brief description",
+        "Hover triggers elevation and subtle tilt animation",
+        "Cards are responsive across mobile, tablet, and desktop"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build Products Overview section on Home page showcasing Auto Apply Jobs with AI as primary product and displaying coming soon placeholders for AI Business Advisor and AI Music Creation Tool.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Products Overview (Auto Apply Jobs AI + Coming Soon items)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Auto Apply Jobs AI displayed as featured product with description",
+        "Coming soon badges visible on AI Business Advisor and AI Music Creation Tool",
+        "Section uses card-based layout with consistent styling",
+        "Links route to /products page for more details"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create Why Start2Solve / Trust Section on Home page with founder-led credibility content emphasizing confidence, intelligence, stability, innovation, and scalability.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Why Start2Solve / Trust Section (founder-led vibe, credibility)",
+          "Tone: Confidence, intelligence, stability, innovation, scalability"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section displays trust-building content about Start2Solve",
+        "Founder-led messaging present with professional tone",
+        "Content emphasizes company values: confidence, intelligence, stability, innovation, scalability",
+        "Visual elements support credibility (testimonials, stats, or trust badges)"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Add CTA Section on Home page with 'Request Quote' and 'Book Call' buttons. Include button ripple effects on click.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "CTA Section (Request Quote / Book Call)",
+          "Button ripple effects"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Two prominent CTA buttons displayed: 'Request Quote' and 'Book Call'",
+        "Ripple animation triggers on button click",
+        "Buttons route to appropriate destinations (contact form or booking)",
+        "Section has high visual prominence with contrasting colors"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create structured Footer component with organized links (Services, Products, About, Contact), social media icons, and contact information. Must be consistent across all pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Footer (structured links + social + contact)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer displays on all pages",
+        "Navigation links organized in columns: Services, Products, About, Contact",
+        "Social media icons present and linked",
+        "Contact information (email, phone) visible",
+        "Footer styling matches overall dark/blue premium theme"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Build Services page at /services with 4 detailed service blocks (Website Development, Mobile App Development, AI Tool Development, Custom Software Solutions). Each block must include description, benefits, target customers, and 'Request Quote' CTA button.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Services /services",
+          "Include 4 service blocks with: Description, benefits, target customers, and a \"Request Quote\" CTA button for each"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Services page accessible at /services route",
+        "Four service blocks displayed: Website Development, Mobile App Development, AI Tool Development, Custom Software Solutions",
+        "Each block includes description, benefits list, target customer segment, and 'Request Quote' button",
+        "Content is benefit-focused and conversion-oriented",
+        "Buttons route to contact form with service pre-selected"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Add 'How we work' mini process section on Services page showing workflow stages: Discover → Build → Launch → Support with visual progression indicators.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Add a \"How we work\" mini process section (Discover → Build → Launch → Support)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Process section displays four stages: Discover, Build, Launch, Support",
+        "Visual arrows or connectors show progression between stages",
+        "Each stage includes brief description of activities",
+        "Section uses timeline or step-by-step layout design"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Create Products page at /products featuring Auto Apply Jobs with AI including description, features, benefits, target countries (USA, UK, Canada, India), and 'Signup / Early Access' CTA.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Products /products",
+          "1) Auto Apply Jobs with AI - Description, features, benefits - Target countries: USA, UK, Canada, India - CTA: Signup / Early Access"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Products page accessible at /products route",
+        "Auto Apply Jobs with AI prominently featured as hero product",
+        "Description explains value proposition clearly",
+        "Features list highlights key capabilities",
+        "Benefits section shows user outcomes",
+        "Target countries displayed: USA, UK, Canada, India",
+        "'Signup / Early Access' CTA button present and functional"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Add AI Business Advisor coming soon section on Products page with brief overview and roadmap teaser showing future launch timeline.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "2) AI Business Advisor (Coming Soon) - brief overview + roadmap teaser"
+        ]
+      },
+      "acceptanceCriteria": [
+        "'Coming Soon' badge clearly visible on AI Business Advisor section",
+        "Brief product overview explains concept and value",
+        "Roadmap teaser indicates approximate launch timeline",
+        "Section maintains premium visual quality with teaser graphics"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Add AI Music Creation Tool coming soon section on Products page with concept explanation and teaser visuals showing future capabilities.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "3) AI Music Creation Tool (Coming Soon) - concept explanation + teaser visuals"
+        ]
+      },
+      "acceptanceCriteria": [
+        "'Coming Soon' badge displayed on AI Music Creation Tool",
+        "Concept explanation describes tool functionality and use cases",
+        "Teaser visuals suggest music creation interface or features",
+        "Section uses engaging graphics to build anticipation"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Implement interactive product showcase on Products page using 3D card flip, carousel, or smooth hover interactions to display product information dynamically.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Include interactive product showcase (3D card flip / carousel / smooth hover interactions)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Products displayed in interactive card format",
+        "Cards flip on hover or click to reveal additional details",
+        "Carousel navigation allows browsing multiple products if implemented",
+        "Smooth animations enhance user interaction",
+        "Works responsively on touch devices"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Build About page at /about including company background, vision and mission statements, long-term goals, and founder message with photo placeholder in premium 'Founder Note' section.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "About /about",
+          "Company background - Vision & mission - Founder message - Long-term goals",
+          "Add a premium \"Founder Note\" section with photo placeholder"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About page accessible at /about route",
+        "Company background section tells Start2Solve story",
+        "Vision and mission statements clearly displayed",
+        "Long-term goals section outlines future direction",
+        "Founder Note section includes photo placeholder and message",
+        "Content builds credibility and trust"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Create Contact page at /contact with secure form including Name, Email, Message fields with validation. Display business email, WhatsApp button, and Calendly placeholder for meeting booking. Form submissions must be delivered to admin email with success/failure toast notifications.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Contact /contact",
+          "Contact form: Name, Email, Message - Business email display - WhatsApp button - Optional: meeting booking section (Calendly placeholder)",
+          "form submissions must be secure and delivered to admin email. Show success/failure states with toasts"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact page accessible at /contact route",
+        "Form includes Name, Email, Message fields with client-side validation",
+        "Business email address displayed prominently",
+        "WhatsApp button links to Start2Solve WhatsApp",
+        "Calendly placeholder section ready for integration",
+        "Form submissions send to admin email securely",
+        "Success toast appears on successful submission",
+        "Error toast appears on submission failure",
+        "Spam protection implemented"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Design and implement consistent dark/blue premium color system across all pages. Use modern typography with Inter or Poppins for headings and Inter or Roboto for body text. Apply grid-based layout, card-based components, rounded corners, subtle shadows/glows, and ample whitespace throughout.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Theme: Dark / Blue preferred, but must feel unique and high-end",
+          "Use modern typography (e.g., Inter/Poppins for headings, Inter/Roboto for body)",
+          "Grid-based system - Card-based components - Modular sections - Plenty of whitespace - Rounded corners (premium), subtle shadows/glows"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Dark/blue color palette applied consistently across all pages",
+        "Color system defined with primary, secondary, accent, and neutral colors",
+        "Headings use Inter or Poppins font family",
+        "Body text uses Inter or Roboto font family",
+        "Grid layout system maintains alignment and spacing",
+        "Card components have rounded corners and subtle shadows",
+        "Whitespace creates breathing room between sections",
+        "Design feels premium and unique, not template-based"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Implement micro-interactions across the site including hover elevation on cards, subtle tilt effects, button ripple effects, smooth scroll behavior, loading animations, form validation animations, and page transitions between routes.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "UI must feel like top SaaS startups with micro-interactions: Hover elevation, subtle tilt on cards - Button ripple effects - Smooth scroll - Loading animations - Form validation animations - Page transitions between routes"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Cards elevate and tilt subtly on hover",
+        "Buttons show ripple animation on click",
+        "Smooth scroll behavior enabled throughout site",
+        "Loading animations display during content fetch or page load",
+        "Form fields animate on validation success/error",
+        "Page transitions animate when navigating between routes",
+        "All animations perform smoothly at 60fps"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Add 3D and motion effects throughout the site using Three.js/React Three Fiber including floating panels/cards, light parallax scrolling, and animated icons using Lottie. Optimize with lazy-loading, texture optimization, GPU-friendly rendering, and mobile fallbacks targeting load time under 3 seconds.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "3D hero using Three.js/WebGL or Spline - Floating panels/cards - Light parallax scrolling - Animated icons/illustrations (Lottie allowed)",
+          "Performance rules: Lazy-load 3D assets - Optimize textures - GPU-friendly rendering - Mobile fallback (simplified animations/static)",
+          "Ensure page feels fast and smooth (target load under ~3 seconds)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "3D elements implemented using Three.js/React Three Fiber",
+        "Floating panels or cards animate with depth effect",
+        "Parallax scrolling applied subtly to create depth",
+        "Lottie animations used for icons where appropriate",
+        "3D assets lazy-load to prevent initial blocking",
+        "Textures optimized for web delivery",
+        "GPU acceleration utilized for rendering",
+        "Mobile devices receive simplified or static fallback versions",
+        "Page load time under 3 seconds on average connection"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Ensure full responsive design across mobile, tablet, and desktop breakpoints with SEO-friendly structure including proper meta tags, semantic HTML headings, and performance optimization.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Fully responsive: mobile/tablet/desktop",
+          "SEO-friendly structure (meta tags, semantic headings, performance)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Layout adapts correctly at mobile (<768px), tablet (768-1024px), and desktop (>1024px) breakpoints",
+        "Touch interactions work properly on mobile devices",
+        "Meta tags present on all pages with unique titles and descriptions",
+        "Semantic HTML5 tags used (header, nav, main, section, article, footer)",
+        "Heading hierarchy follows proper structure (h1-h6)",
+        "Images have alt attributes",
+        "Performance optimizations applied (code splitting, image optimization, lazy loading)"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Scaffold future-ready architecture with placeholders for user login system, dashboard, and subscription integration without full implementation.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Future-ready architecture placeholders: user login system (not necessarily fully built, but scaffolded) - dashboard - subscription integration"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Authentication hook or context created with placeholder logic",
+        "Dashboard route defined with basic layout structure",
+        "Subscription/payment integration points identified in codebase",
+        "Architecture allows easy expansion when features are needed",
+        "Documentation comments explain integration points"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Write premium, benefit-focused marketing copy for all pages including strong headlines, vision statements, service descriptions, product messaging for Auto Apply Jobs with AI, coming soon tool teasers, and multiple CTAs throughout the site (Request Quote, Book Call, Get Started, Early Access).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Write premium marketing copy, not generic",
+          "Strong headline + vision statement on Home - Clear, benefit-led service descriptions - Product messaging for \"Auto Apply Jobs with AI\" - Coming soon tool teasers that feel real and credible - Multiple CTAs across the site: Request Quote, Book Call, Get Started, Early Access"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Home page has compelling headline and vision statement",
+        "Service descriptions focus on benefits and outcomes, not just features",
+        "Auto Apply Jobs with AI copy emphasizes value for job seekers",
+        "Coming soon products have credible, exciting teaser copy",
+        "CTAs appear strategically throughout site with clear action verbs",
+        "Copy maintains business-professional, global tone",
+        "All text is conversion-focused and avoids generic phrases"
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "text": "Implement professional naming conventions using clean component names (HomeHero3D, ServicesGrid, ProductShowcase, PrimaryCTA, ContactForm, FooterLinks), organized file structure (/components/sections, /components/ui, /lib, /styles), and consistent CSS class naming.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Use clean professional naming: Components: HomeHero3D, ServicesGrid, ProductShowcase, PrimaryCTA, ContactForm, FooterLinks - Files: HomeHero3D.tsx, ServicesGrid.tsx - Folders: /components/sections, /components/ui, /lib, /styles - CSS classes: consistent, no random naming"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Component names follow PascalCase convention (e.g., HomeHero3D, ServicesGrid)",
+        "File names match component names with .tsx extension",
+        "Folder structure organized: /components/sections for page sections, /components/ui for reusable UI, /lib for utilities, /styles for global styles",
+        "CSS classes use consistent naming pattern (BEM, camelCase, or kebab-case)",
+        "No random or unclear naming in codebase"
+      ]
+    }
+  ],
+  "constraints": [
+    "Must use dark/blue color theme but ensure unique high-end appearance, not typical neon-only design",
+    "3D elements must have mobile fallbacks for low-end devices",
+    "Page load time must target under 3 seconds",
+    "Must NOT use generic templates - design must feel unique and premium",
+    "All copy must be business-professional and conversion-focused, not generic",
+    "Architecture must support future user login, dashboard, and subscription features without full implementation now"
+  ],
+  "nonGoals": [
+    "Full user authentication system implementation (only scaffolding)",
+    "Complete dashboard with all features (only layout structure)",
+    "Active subscription payment processing (only integration points)",
+    "Backend database setup beyond contact form handling",
+    "Multiple language support or internationalization",
+    "Blog or content management system",
+    "Live chat functionality",
+    "Advanced analytics dashboard"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Start2Solve company logo with modern AI-focused design, suitable for dark backgrounds (start2solve-logo.dim_200x60.png)",
+      "Futuristic AI neural network 3D scene background for hero section with blue and purple nodes (hero-3d-background.dim_1920x1080.png)",
+      "Website development service icon with modern geometric design (service-web-dev.dim_128x128.png)",
+      "Mobile app development service icon with device silhouettes (service-mobile-app.dim_128x128.png)",
+      "AI tool development service icon with brain and circuit imagery (service-ai-tool.dim_128x128.png)",
+      "Custom software service icon with modular building blocks (service-custom-software.dim_128x128.png)",
+      "Auto Apply Jobs AI product hero image showing job application automation interface (product-auto-apply-jobs.dim_800x500.png)",
+      "AI Business Advisor coming soon teaser visual with business analytics theme (product-ai-business-advisor-teaser.dim_600x400.png)",
+      "AI Music Creation Tool coming soon teaser with musical waveforms and AI elements (product-ai-music-tool-teaser.dim_600x400.png)",
+      "Founder professional photo placeholder with premium backdrop (founder-photo-placeholder.dim_400x400.png)",
+      "Abstract trust badge or certification emblem for credibility section (trust-badge.dim_150x150.png)"
+    ],
+    "edits": []
+  }
+}

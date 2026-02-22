@@ -1,0 +1,20 @@
+{
+  "frontend/src/components/ui/LoadingSpinner.tsx": "Loading spinner component with animated circular progress indicator for page/content loading states.",
+  "frontend/src/components/ui/PageTransition.tsx": "Page transition wrapper applying fade-in animation to page content during route changes.",
+  "frontend/src/components/ui/PrimaryCTA.tsx": "Primary CTA button component with ripple click animation effect, variant support (primary/secondary), and icon support.",
+  "frontend/src/components/ui/AnimatedCard.tsx": "Card wrapper component providing hover elevation and transform effects for child content.",
+  "frontend/src/components/ui/InteractiveProductCard.tsx": "3D flip card component for products with front/back faces, click/keyboard interaction, and customizable back content.",
+  "frontend/src/components/custom/LoadingSpinner.tsx": "Loading spinner component with animated circular progress indicator for page/content loading states.",
+  "frontend/src/components/custom/PageTransition.tsx": "Page transition wrapper applying fade-in animation to page content during route changes.",
+  "frontend/src/components/custom/PrimaryCTA.tsx": "Primary CTA button component with ripple click animation effect, variant support (primary/secondary), and icon support.",
+  "frontend/src/components/custom/AnimatedCard.tsx": "Card wrapper component providing hover elevation and transform effects for child content.",
+  "frontend/src/components/custom/InteractiveProductCard.tsx": "3D flip card component for products with front/back faces, click/keyboard interaction, and customizable back content.",
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, lazy-loaded pages, layout with Header/Footer, theme provider, auth context, and toast notifications using custom components from /components/custom directory.",
+  "frontend/src/components/sections/CTASection.tsx": "Call-to-action section with gradient background, compelling headline, and dual CTAs for requesting quotes and booking calls using custom PrimaryCTA component.",
+  "frontend/src/components/sections/ComingSoonProduct.tsx": "Reusable coming soon product component with image, overview, roadmap teaser, features list, and coming soon badge using custom AnimatedCard wrapper.",
+  "frontend/src/components/sections/ProductShowcase.tsx": "Products showcase featuring Auto Apply Jobs AI and coming soon products with interactive cards, badges, and navigation to products page using custom AnimatedCard component.",
+  "frontend/src/components/sections/ServicesGrid.tsx": "Services overview section displaying 4 service cards with icons, descriptions, features, hover animations using custom AnimatedCard, and CTA to services page.",
+  "frontend/src/pages/Services.tsx": "Services page with detailed service blocks, benefits, target customers, process timeline, and CTAs for each service using custom AnimatedCard component.",
+  "frontend/src/pages/Products.tsx": "Products page featuring Auto Apply Jobs AI with full details, coming soon products, interactive showcase using custom InteractiveProductCard, and conversion-focused CTAs.",
+  "frontend/src/index.css": "Global styles with OKLCH color system for light/dark modes, custom animations, 3D transform utilities, smooth scrolling, custom scrollbar styling, and font imports for Inter and Poppins."
+}

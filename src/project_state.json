@@ -1,0 +1,360 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Premium, futuristic AI company website for Start2Solve with 3D visuals, smooth animations, and modern dark/blue theme. Includes Home, Services, Products (Auto Apply Jobs AI + coming soon tools), About, and Contact pages. Optimized for lead generation with multiple CTAs. Built with Next.js, TypeScript, Tailwind, Three.js/React Three Fiber, and Framer Motion. Fully responsive, SEO-friendly, with secure forms and future-ready architecture for user login and subscriptions.",
+  "architectural_notes": [
+    "Next.js (React) with TypeScript frontend",
+    "Tailwind CSS for styling with custom design system",
+    "Three.js/React Three Fiber for 3D hero scene with WebGL rendering",
+    "Framer Motion and GSAP for animations and transitions",
+    "Node.js or Python backend for contact form API",
+    "PostgreSQL or MongoDB for optional database",
+    "Vercel or AWS for hosting and deployment",
+    "Modular component architecture with /components/sections, /components/ui structure",
+    "Lazy-loading and GPU optimization for 3D assets",
+    "SEO-optimized with semantic HTML and meta tags"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Start2Solve company logo with modern AI-focused design, suitable for dark backgrounds (start2solve-logo.dim_200x60.png)\n- Futuristic AI neural network 3D scene background for hero section with blue and purple nodes (hero-3d-background.dim_1920x1080.png)\n- Website development service icon with modern geometric design (service-web-dev.dim_128x128.png)\n- Mobile app development service icon with device silhouettes (service-mobile-app.dim_128x128.png)\n- AI tool development service icon with brain and circuit imagery (service-ai-tool.dim_128x128.png)\n- Custom software service icon with modular building blocks (service-custom-software.dim_128x128.png)\n- Auto Apply Jobs AI product hero image showing job application automation interface (product-auto-apply-jobs.dim_800x500.png)\n- AI Business Advisor coming soon teaser visual with business analytics theme (product-ai-business-advisor-teaser.dim_600x400.png)\n- AI Music Creation Tool coming soon teaser with musical waveforms and AI elements (product-ai-music-tool-teaser.dim_600x400.png)\n- Founder professional photo placeholder with premium backdrop (founder-photo-placeholder.dim_400x400.png)\n- Abstract trust badge or certification emblem for credibility section (trust-badge.dim_150x150.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-sticky-header-navigation-component-with-start2solve-logo-navigation-links-home-services-products-about-contact-and-primary-cta-button-must-remain-fixed-at-top-during-scroll-with-subtle-background-blur-effect",
+      "title": "Create sticky header/navigation component with Start2Solve logo, navigation links (Home, Services, Products, About, Contact), and primary CTA button. Must remain fixed at top during scroll with subtle background blur effect.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-3d-hero-section-on-home-page-using-three-js-react-three-fiber-featuring-futuristic-ai-neural-network-or-floating-devices-scene-include-headline-subheadline-and-two-ctas-book-a-call-and-get-started-must-have-fallback-for-low-end-mobile-devices",
+      "title": "Implement 3D Hero Section on Home page using Three.js/React Three Fiber featuring futuristic AI neural network or floating devices scene. Include headline, subheadline, and two CTAs ('Book a Call' and 'Get Started'). Must have fallback for low-end mobile devices.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-services-overview-section-on-home-page-with-4-service-cards-website-development-mobile-app-development-ai-tool-development-and-custom-software-solutions-each-card-must-have-hover-elevation-and-tilt-effects",
+      "title": "Create Services Overview section on Home page with 4 service cards: Website Development, Mobile App Development, AI Tool Development, and Custom Software Solutions. Each card must have hover elevation and tilt effects.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-products-overview-section-on-home-page-showcasing-auto-apply-jobs-with-ai-as-primary-product-and-displaying-coming-soon-placeholders-for-ai-business-advisor-and-ai-music-creation-tool",
+      "title": "Build Products Overview section on Home page showcasing Auto Apply Jobs with AI as primary product and displaying coming soon placeholders for AI Business Advisor and AI Music Creation Tool.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-why-start2solve-trust-section-on-home-page-with-founder-led-credibility-content-emphasizing-confidence-intelligence-stability-innovation-and-scalability",
+      "title": "Create Why Start2Solve / Trust Section on Home page with founder-led credibility content emphasizing confidence, intelligence, stability, innovation, and scalability.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-cta-section-on-home-page-with-request-quote-and-book-call-buttons-include-button-ripple-effects-on-click",
+      "title": "Add CTA Section on Home page with 'Request Quote' and 'Book Call' buttons. Include button ripple effects on click.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-structured-footer-component-with-organized-links-services-products-about-contact-social-media-icons-and-contact-information-must-be-consistent-across-all-pages",
+      "title": "Create structured Footer component with organized links (Services, Products, About, Contact), social media icons, and contact information. Must be consistent across all pages.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-services-page-at-services-with-4-detailed-service-blocks-website-development-mobile-app-development-ai-tool-development-custom-software-solutions-each-block-must-include-description-benefits-target-customers-and-request-quote-cta-button",
+      "title": "Build Services page at /services with 4 detailed service blocks (Website Development, Mobile App Development, AI Tool Development, Custom Software Solutions). Each block must include description, benefits, target customers, and 'Request Quote' CTA button.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-how-we-work-mini-process-section-on-services-page-showing-workflow-stages-discover-build-launch-support-with-visual-progression-indicators",
+      "title": "Add 'How we work' mini process section on Services page showing workflow stages: Discover → Build → Launch → Support with visual progression indicators.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-products-page-at-products-featuring-auto-apply-jobs-with-ai-including-description-features-benefits-target-countries-usa-uk-canada-india-and-signup-early-access-cta",
+      "title": "Create Products page at /products featuring Auto Apply Jobs with AI including description, features, benefits, target countries (USA, UK, Canada, India), and 'Signup / Early Access' CTA.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-ai-business-advisor-coming-soon-section-on-products-page-with-brief-overview-and-roadmap-teaser-showing-future-launch-timeline",
+      "title": "Add AI Business Advisor coming soon section on Products page with brief overview and roadmap teaser showing future launch timeline.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-ai-music-creation-tool-coming-soon-section-on-products-page-with-concept-explanation-and-teaser-visuals-showing-future-capabilities",
+      "title": "Add AI Music Creation Tool coming soon section on Products page with concept explanation and teaser visuals showing future capabilities.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-interactive-product-showcase-on-products-page-using-3d-card-flip-carousel-or-smooth-hover-interactions-to-display-product-information-dynamically",
+      "title": "Implement interactive product showcase on Products page using 3D card flip, carousel, or smooth hover interactions to display product information dynamically.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-about-page-at-about-including-company-background-vision-and-mission-statements-long-term-goals-and-founder-message-with-photo-placeholder-in-premium-founder-note-section",
+      "title": "Build About page at /about including company background, vision and mission statements, long-term goals, and founder message with photo placeholder in premium 'Founder Note' section.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-contact-page-at-contact-with-secure-form-including-name-email-message-fields-with-validation-display-business-email-whatsapp-button-and-calendly-placeholder-for-meeting-booking-form-submissions-must-be-delivered-to-admin-email-with-success-failure-toast-notifications",
+      "title": "Create Contact page at /contact with secure form including Name, Email, Message fields with validation. Display business email, WhatsApp button, and Calendly placeholder for meeting booking. Form submissions must be delivered to admin email with success/failure toast notifications.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-and-implement-consistent-dark-blue-premium-color-system-across-all-pages-use-modern-typography-with-inter-or-poppins-for-headings-and-inter-or-roboto-for-body-text-apply-grid-based-layout-card-based-components-rounded-corners-subtle-shadows-glows-and-ample-whitespace-throughout",
+      "title": "Design and implement consistent dark/blue premium color system across all pages. Use modern typography with Inter or Poppins for headings and Inter or Roboto for body text. Apply grid-based layout, card-based components, rounded corners, subtle shadows/glows, and ample whitespace throughout.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-micro-interactions-across-the-site-including-hover-elevation-on-cards-subtle-tilt-effects-button-ripple-effects-smooth-scroll-behavior-loading-animations-form-validation-animations-and-page-transitions-between-routes",
+      "title": "Implement micro-interactions across the site including hover elevation on cards, subtle tilt effects, button ripple effects, smooth scroll behavior, loading animations, form validation animations, and page transitions between routes.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-full-responsive-design-across-mobile-tablet-and-desktop-breakpoints-with-seo-friendly-structure-including-proper-meta-tags-semantic-html-headings-and-performance-optimization",
+      "title": "Ensure full responsive design across mobile, tablet, and desktop breakpoints with SEO-friendly structure including proper meta tags, semantic HTML headings, and performance optimization.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-scaffold-future-ready-architecture-with-placeholders-for-user-login-system-dashboard-and-subscription-integration-without-full-implementation",
+      "title": "Scaffold future-ready architecture with placeholders for user login system, dashboard, and subscription integration without full implementation.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-write-premium-benefit-focused-marketing-copy-for-all-pages-including-strong-headlines-vision-statements-service-descriptions-product-messaging-for-auto-apply-jobs-with-ai-coming-soon-tool-teasers-and-multiple-ctas-throughout-the-site-request-quote-book-call-get-started-early-access",
+      "title": "Write premium, benefit-focused marketing copy for all pages including strong headlines, vision statements, service descriptions, product messaging for Auto Apply Jobs with AI, coming soon tool teasers, and multiple CTAs throughout the site (Request Quote, Book Call, Get Started, Early Access).",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-professional-naming-conventions-using-clean-component-names-homehero3d-servicesgrid-productshowcase-primarycta-contactform-footerlinks-organized-file-structure-components-sections-components-ui-lib-styles-and-consistent-css-class-naming",
+      "title": "Implement professional naming conventions using clean component names (HomeHero3D, ServicesGrid, ProductShowcase, PrimaryCTA, ContactForm, FooterLinks), organized file structure (/components/sections, /components/ui, /lib, /styles), and consistent CSS class naming.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Sticky header/nav with logo, links, and CTA button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "3D Hero Section with futuristic AI/neural network scene using Three.js/React Three Fiber with mobile fallback",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Services Overview section with 4 service cards on Home page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Products Overview section showcasing Auto Apply Jobs AI and coming soon products",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Why Start2Solve / Trust Section with founder-led credibility content",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "CTA Section for Request Quote / Book Call",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Footer with structured links, social media, and contact info",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Services page (/services) with 4 detailed service blocks and Request Quote CTAs",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "How we work mini process section (Discover → Build → Launch → Support)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Products page (/products) featuring Auto Apply Jobs with AI with description, features, benefits, and target countries",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "AI Business Advisor (Coming Soon) section with roadmap teaser",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "AI Music Creation Tool (Coming Soon) section with concept and teaser visuals",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Interactive product showcase with 3D card flip/carousel/hover interactions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "About page (/about) with company background, vision, mission, founder message, and Founder Note section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Contact page (/contact) with secure form (Name, Email, Message), business email display, WhatsApp button, and Calendly placeholder",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Dark/blue premium design system with consistent colors, modern typography, grid layout, and card components",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Micro-interactions including hover elevation, card tilt, button ripples, smooth scroll, loading animations, form validation, and page transitions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "3D and motion effects with Three.js/WebGL, floating panels, parallax scrolling, animated icons with Lottie, and GSAP/Framer Motion transitions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Performance optimization with lazy-loading, optimized textures, GPU-friendly rendering, and mobile fallbacks",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Fully responsive design for mobile/tablet/desktop with SEO-friendly structure",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-21",
+      "summary": "Secure contact form with validation, spam protection, and admin email delivery with success/failure toasts",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-22",
+      "summary": "Admin/CMS access for updating content (services, products, home sections)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-23",
+      "summary": "Future-ready architecture scaffolding for user login, dashboard, and subscription integration",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-24",
+      "summary": "Professional naming conventions for components, files, folders, and CSS classes",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-25",
+      "summary": "Premium marketing copy with strong headlines, benefit-led descriptions, and multiple CTAs",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-26",
+      "summary": "Deployment setup with SSL-ready configuration and hosting notes for Vercel/AWS",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-44",
+      "summary": "Add 3D and motion effects throughout the site using Three.js/React Three Fiber including floating panels/cards, light parallax scrolling, and animated icons using Lottie. Optimize with lazy-loading, texture optimization, GPU-friendly rendering, and mobile fallbacks targeting load time under 3 seconds.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Start2Solve",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

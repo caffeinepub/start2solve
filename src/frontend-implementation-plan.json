@@ -1,0 +1,621 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Build premium AI company website with 3D visuals and lead generation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create sticky header/navigation component with logo, navigation links, and primary CTA button",
+      "acceptanceCriteria": [
+        "Header remains fixed at top during page scroll",
+        "Logo displays on left side",
+        "Navigation links route to correct pages",
+        "CTA button prominently displayed on right",
+        "Background blur effect applied on scroll"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/Header.tsx",
+          "operation": "create",
+          "description": "Create sticky header component with Start2Solve logo (using generated image frontend/public/assets/generated/start2solve-logo.dim_200x60.png), navigation links (Home, Services, Products, About, Contact), and primary CTA button. Implement fixed positioning with scroll-triggered background blur effect using Tailwind backdrop-blur utilities."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Header component at the top level of the application layout to ensure it appears on all pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement 3D Hero Section on Home page using Three.js/React Three Fiber with futuristic AI neural network scene",
+      "acceptanceCriteria": [
+        "3D scene renders with futuristic AI/neural network visual theme",
+        "Hero displays headline and subheadline text",
+        "Two CTA buttons present: 'Book a Call' and 'Get Started'",
+        "Mobile devices show simplified or static fallback version",
+        "Scene loads efficiently without blocking page render"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/HomeHero3D.tsx",
+          "operation": "create",
+          "description": "Create 3D hero section using React Three Fiber with futuristic AI neural network scene. Use generated background image frontend/public/assets/generated/hero-3d-background.dim_1920x1080.png as fallback texture. Include headline, subheadline, and two CTAs ('Book a Call', 'Get Started'). Implement mobile detection to show static fallback on low-end devices. Lazy-load 3D assets for performance."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "create",
+          "description": "Create Home page component and render HomeHero3D as the first section."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Home page at root path '/' and wire it into the React Router configuration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create Services Overview section on Home page with 4 service cards featuring hover elevation and tilt effects",
+      "acceptanceCriteria": [
+        "Four service cards displayed in grid layout",
+        "Each card shows service name and brief description",
+        "Hover triggers elevation and subtle tilt animation",
+        "Cards are responsive across mobile, tablet, and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ServicesGrid.tsx",
+          "operation": "create",
+          "description": "Create services overview section with 4 service cards (Website Development, Mobile App Development, AI Tool Development, Custom Software Solutions). Use generated service icons: frontend/public/assets/generated/service-web-dev.dim_128x128.png, frontend/public/assets/generated/service-mobile-app.dim_128x128.png, frontend/public/assets/generated/service-ai-tool.dim_128x128.png, frontend/public/assets/generated/service-custom-software.dim_128x128.png. Implement hover elevation and subtle tilt effects using CSS transforms. Use responsive grid layout (1 column mobile, 2 columns tablet, 4 columns desktop)."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and render ServicesGrid component after the hero section on Home page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Build Products Overview section on Home page showcasing Auto Apply Jobs with AI and coming soon placeholders",
+      "acceptanceCriteria": [
+        "Auto Apply Jobs AI displayed as featured product with description",
+        "Coming soon badges visible on AI Business Advisor and AI Music Creation Tool",
+        "Section uses card-based layout with consistent styling",
+        "Links route to /products page for more details"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ProductShowcase.tsx",
+          "operation": "create",
+          "description": "Create products overview section featuring Auto Apply Jobs AI as primary product using generated image frontend/public/assets/generated/product-auto-apply-jobs.dim_800x500.png. Display coming soon placeholders for AI Business Advisor (frontend/public/assets/generated/product-ai-business-advisor-teaser.dim_600x400.png) and AI Music Creation Tool (frontend/public/assets/generated/product-ai-music-tool-teaser.dim_600x400.png). Use card-based layout with 'Coming Soon' badges. Include link to /products page for more details."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and render ProductShowcase component after ServicesGrid section on Home page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create Why Start2Solve / Trust Section on Home page with founder-led credibility content",
+      "acceptanceCriteria": [
+        "Section displays trust-building content about Start2Solve",
+        "Founder-led messaging present with professional tone",
+        "Content emphasizes company values: confidence, intelligence, stability, innovation, scalability",
+        "Visual elements support credibility (testimonials, stats, or trust badges)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/TrustSection.tsx",
+          "operation": "create",
+          "description": "Create Why Start2Solve / Trust section with founder-led credibility content emphasizing confidence, intelligence, stability, innovation, and scalability. Use generated trust badge image frontend/public/assets/generated/trust-badge.dim_150x150.png. Include premium copy that builds credibility and trust with professional tone."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and render TrustSection component after ProductShowcase section on Home page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Add CTA Section on Home page with 'Request Quote' and 'Book Call' buttons featuring ripple effects",
+      "acceptanceCriteria": [
+        "Two prominent CTA buttons displayed: 'Request Quote' and 'Book Call'",
+        "Ripple animation triggers on button click",
+        "Buttons route to appropriate destinations (contact form or booking)",
+        "Section has high visual prominence with contrasting colors"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ui/PrimaryCTA.tsx",
+          "operation": "create",
+          "description": "Create reusable primary CTA button component with ripple effect animation on click using CSS pseudo-elements and JavaScript event listeners. Support button text, link destination, and styling variants."
+        },
+        {
+          "path": "frontend/src/components/sections/CTASection.tsx",
+          "operation": "create",
+          "description": "Create CTA section with two PrimaryCTA buttons: 'Request Quote' (linking to /contact) and 'Book Call' (linking to /contact with booking intent). Use high-contrast colors and prominent positioning for maximum visibility."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and render CTASection component after TrustSection on Home page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create structured Footer component with organized links, social media icons, and contact information",
+      "acceptanceCriteria": [
+        "Footer displays on all pages",
+        "Navigation links organized in columns: Services, Products, About, Contact",
+        "Social media icons present and linked",
+        "Contact information (email, phone) visible",
+        "Footer styling matches overall dark/blue premium theme"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/FooterLinks.tsx",
+          "operation": "create",
+          "description": "Create footer component with organized links in columns (Services, Products, About, Contact), social media icons, and contact information. Use dark/blue premium color scheme consistent with site theme. Implement responsive layout (stacked columns on mobile, side-by-side on desktop)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render FooterLinks component at the bottom of the application layout to ensure it appears on all pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Build Services page at /services with 4 detailed service blocks including descriptions, benefits, target customers, and CTAs",
+      "acceptanceCriteria": [
+        "Services page accessible at /services route",
+        "Four service blocks displayed: Website Development, Mobile App Development, AI Tool Development, Custom Software Solutions",
+        "Each block includes description, benefits list, target customer segment, and 'Request Quote' button",
+        "Content is benefit-focused and conversion-oriented",
+        "Buttons route to contact form with service pre-selected"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Services.tsx",
+          "operation": "create",
+          "description": "Create Services page with 4 detailed service blocks (Website Development, Mobile App Development, AI Tool Development, Custom Software Solutions). Each block includes description, benefits list, target customer segment, and 'Request Quote' CTA button using PrimaryCTA component. Use generated service icons for visual appeal. Implement benefit-focused, conversion-oriented copy."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Services page at '/services' path and wire it into the React Router configuration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Add 'How we work' mini process section on Services page showing workflow stages with visual progression",
+      "acceptanceCriteria": [
+        "Process section displays four stages: Discover, Build, Launch, Support",
+        "Visual arrows or connectors show progression between stages",
+        "Each stage includes brief description of activities",
+        "Section uses timeline or step-by-step layout design"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ProcessTimeline.tsx",
+          "operation": "create",
+          "description": "Create 'How we work' process section displaying workflow stages: Discover → Build → Launch → Support. Use timeline or step-by-step layout with visual arrows/connectors showing progression. Include brief description for each stage. Implement responsive design (vertical on mobile, horizontal on desktop)."
+        },
+        {
+          "path": "frontend/src/pages/Services.tsx",
+          "operation": "modify",
+          "description": "Import and render ProcessTimeline component after the service blocks on Services page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Create Products page at /products featuring Auto Apply Jobs with AI including description, features, benefits, target countries, and CTA",
+      "acceptanceCriteria": [
+        "Products page accessible at /products route",
+        "Auto Apply Jobs with AI prominently featured as hero product",
+        "Description explains value proposition clearly",
+        "Features list highlights key capabilities",
+        "Benefits section shows user outcomes",
+        "Target countries displayed: USA, UK, Canada, India",
+        "'Signup / Early Access' CTA button present and functional"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Products.tsx",
+          "operation": "create",
+          "description": "Create Products page with Auto Apply Jobs with AI as hero product using generated image frontend/public/assets/generated/product-auto-apply-jobs.dim_800x500.png. Include description, features list, benefits section, and target countries (USA, UK, Canada, India). Add 'Signup / Early Access' CTA button using PrimaryCTA component. Implement benefit-focused, conversion-oriented copy."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Products page at '/products' path and wire it into the React Router configuration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Add AI Business Advisor coming soon section on Products page with overview and roadmap teaser",
+      "acceptanceCriteria": [
+        "'Coming Soon' badge clearly visible on AI Business Advisor section",
+        "Brief product overview explains concept and value",
+        "Roadmap teaser indicates approximate launch timeline",
+        "Section maintains premium visual quality with teaser graphics"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ComingSoonProduct.tsx",
+          "operation": "create",
+          "description": "Create reusable coming soon product section component that accepts product name, overview text, roadmap teaser, and image. Display prominent 'Coming Soon' badge. Maintain premium visual quality."
+        },
+        {
+          "path": "frontend/src/pages/Products.tsx",
+          "operation": "modify",
+          "description": "Import and render ComingSoonProduct component for AI Business Advisor using generated teaser image frontend/public/assets/generated/product-ai-business-advisor-teaser.dim_600x400.png. Include brief overview and roadmap teaser text."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Add AI Music Creation Tool coming soon section on Products page with concept explanation and teaser visuals",
+      "acceptanceCriteria": [
+        "'Coming Soon' badge displayed on AI Music Creation Tool",
+        "Concept explanation describes tool functionality and use cases",
+        "Teaser visuals suggest music creation interface or features",
+        "Section uses engaging graphics to build anticipation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Products.tsx",
+          "operation": "modify",
+          "description": "Render another ComingSoonProduct component for AI Music Creation Tool using generated teaser image frontend/public/assets/generated/product-ai-music-tool-teaser.dim_600x400.png. Include concept explanation and engaging teaser copy."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Implement interactive product showcase on Products page using 3D card flip, carousel, or smooth hover interactions",
+      "acceptanceCriteria": [
+        "Products displayed in interactive card format",
+        "Cards flip on hover or click to reveal additional details",
+        "Carousel navigation allows browsing multiple products if implemented",
+        "Smooth animations enhance user interaction",
+        "Works responsively on touch devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ui/InteractiveProductCard.tsx",
+          "operation": "create",
+          "description": "Create interactive product card component with 3D flip effect on hover/click to reveal additional details. Implement smooth CSS transforms and transitions. Support touch interactions for mobile devices. Card accepts product data props (name, description, image, features)."
+        },
+        {
+          "path": "frontend/src/pages/Products.tsx",
+          "operation": "modify",
+          "description": "Integrate InteractiveProductCard components into Products page layout, wrapping product content to enable interactive showcase functionality."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Build About page at /about including company background, vision/mission, long-term goals, and premium Founder Note section",
+      "acceptanceCriteria": [
+        "About page accessible at /about route",
+        "Company background section tells Start2Solve story",
+        "Vision and mission statements clearly displayed",
+        "Long-term goals section outlines future direction",
+        "Founder Note section includes photo placeholder and message",
+        "Content builds credibility and trust"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/About.tsx",
+          "operation": "create",
+          "description": "Create About page with company background, vision and mission statements, and long-term goals sections. Include premium 'Founder Note' section with generated founder photo frontend/public/assets/generated/founder-photo-placeholder.dim_400x400.png and message. Use credibility-building, trust-focused copy with professional tone."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for About page at '/about' path and wire it into the React Router configuration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Create Contact page at /contact with secure form, validation, business contact info, and success/failure toast notifications",
+      "acceptanceCriteria": [
+        "Contact page accessible at /contact route",
+        "Form includes Name, Email, Message fields with client-side validation",
+        "Business email address displayed prominently",
+        "WhatsApp button links to Start2Solve WhatsApp",
+        "Calendly placeholder section ready for integration",
+        "Form submissions send to admin email securely",
+        "Success toast appears on successful submission",
+        "Error toast appears on submission failure",
+        "Spam protection implemented"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/ContactForm.tsx",
+          "operation": "create",
+          "description": "Create contact form component with Name, Email, Message fields and client-side validation. Implement form submission that calls backend submitContactForm method from backend interface with timestamp. Display success/failure toast notifications using toast library. Include spam protection measures (honeypot field, rate limiting on client side)."
+        },
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "create",
+          "description": "Create Contact page rendering ContactForm component. Display business email address prominently. Add WhatsApp button with link. Include Calendly placeholder section for future meeting booking integration."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Contact page at '/contact' path and wire it into the React Router configuration."
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Design and implement consistent dark/blue premium color system with modern typography, grid layout, and premium styling throughout",
+      "acceptanceCriteria": [
+        "Dark/blue color palette applied consistently across all pages",
+        "Color system defined with primary, secondary, accent, and neutral colors",
+        "Headings use Inter or Poppins font family",
+        "Body text uses Inter or Roboto font family",
+        "Grid layout system maintains alignment and spacing",
+        "Card components have rounded corners and subtle shadows",
+        "Whitespace creates breathing room between sections",
+        "Design feels premium and unique, not template-based"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure dark/blue premium color system in Tailwind theme with primary, secondary, accent, and neutral colors. Set up Inter or Poppins for headings and Inter or Roboto for body text in font families. Define consistent border radius values for premium rounded corners. Configure shadow utilities for subtle glows. Ensure unique high-end appearance avoiding typical neon-only design."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Import fonts from Google Fonts or local sources. Define global CSS custom properties for color system. Set up base styles for typography hierarchy. Apply grid-based layout utilities. Configure whitespace and spacing scales. Ensure consistent application of premium styling patterns across the application."
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Implement micro-interactions across the site including hover effects, button ripples, smooth scroll, loading animations, form validation animations, and page transitions",
+      "acceptanceCriteria": [
+        "Cards elevate and tilt subtly on hover",
+        "Buttons show ripple animation on click",
+        "Smooth scroll behavior enabled throughout site",
+        "Loading animations display during content fetch or page load",
+        "Form fields animate on validation success/error",
+        "Page transitions animate when navigating between routes",
+        "All animations perform smoothly at 60fps"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ui/AnimatedCard.tsx",
+          "operation": "create",
+          "description": "Create reusable animated card component wrapper that applies hover elevation and subtle tilt effects using CSS transforms. Ensure smooth 60fps performance with GPU acceleration."
+        },
+        {
+          "path": "frontend/src/hooks/useSmoothScroll.ts",
+          "operation": "create",
+          "description": "Create custom hook that enables smooth scroll behavior for internal navigation links and anchor scrolling throughout the site."
+        },
+        {
+          "path": "frontend/src/components/ui/LoadingSpinner.tsx",
+          "operation": "create",
+          "description": "Create loading spinner component with smooth animation for displaying during content fetch or page load states."
+        },
+        {
+          "path": "frontend/src/components/ui/PageTransition.tsx",
+          "operation": "create",
+          "description": "Create page transition wrapper component that animates route changes using React Router and CSS transitions. Implement fade or slide animations between pages."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap route components with PageTransition component to enable animated transitions between pages."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add global CSS for smooth scroll behavior. Define keyframe animations for common micro-interactions. Set up transition utilities for form validation animations."
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Add 3D and motion effects using Three.js/React Three Fiber with floating panels, parallax scrolling, animated icons, and mobile fallbacks",
+      "acceptanceCriteria": [
+        "3D elements implemented using Three.js/React Three Fiber",
+        "Floating panels or cards animate with depth effect",
+        "Parallax scrolling applied subtly to create depth",
+        "Lottie animations used for icons where appropriate",
+        "3D assets lazy-load to prevent initial blocking",
+        "Textures optimized for web delivery",
+        "GPU acceleration utilized for rendering",
+        "Mobile devices receive simplified or static fallback versions",
+        "Page load time under 3 seconds on average connection"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ui/FloatingPanel.tsx",
+          "operation": "create",
+          "description": "Create floating panel component using React Three Fiber with subtle depth animation. Implement lazy-loading for 3D assets. Provide static fallback for mobile devices. Optimize textures and use GPU-friendly rendering."
+        },
+        {
+          "path": "frontend/src/hooks/useParallax.ts",
+          "operation": "create",
+          "description": "Create custom hook for light parallax scrolling effect that applies subtle depth to elements as user scrolls. Implement performance throttling and mobile detection."
+        },
+        {
+          "path": "frontend/src/components/ui/AnimatedIcon.tsx",
+          "operation": "create",
+          "description": "Create animated icon component wrapper supporting Lottie animations. Include lazy-loading and fallback to static SVG on low-end devices."
+        },
+        {
+          "path": "frontend/src/utils/deviceDetection.ts",
+          "operation": "create",
+          "description": "Create device detection utility that identifies low-end mobile devices to enable appropriate fallbacks for 3D and motion effects."
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Ensure full responsive design across breakpoints with SEO-friendly structure and performance optimization",
+      "acceptanceCriteria": [
+        "Layout adapts correctly at mobile (<768px), tablet (768-1024px), and desktop (>1024px) breakpoints",
+        "Touch interactions work properly on mobile devices",
+        "Meta tags present on all pages with unique titles and descriptions",
+        "Semantic HTML5 tags used (header, nav, main, section, article, footer)",
+        "Heading hierarchy follows proper structure (h1-h6)",
+        "Images have alt attributes",
+        "Performance optimizations applied (code splitting, image optimization, lazy loading)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/layout/MetaTags.tsx",
+          "operation": "create",
+          "description": "Create MetaTags component for managing page-specific meta tags, titles, and descriptions. Support dynamic content for each route. Ensure unique meta information for all pages."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Add MetaTags component with page-specific title and description. Ensure semantic HTML5 structure with proper heading hierarchy (h1 for main headline). Add alt attributes to all images."
+        },
+        {
+          "path": "frontend/src/pages/Services.tsx",
+          "operation": "modify",
+          "description": "Add MetaTags component with page-specific title and description. Ensure semantic HTML5 structure and proper heading hierarchy. Add alt attributes to all images."
+        },
+        {
+          "path": "frontend/src/pages/Products.tsx",
+          "operation": "modify",
+          "description": "Add MetaTags component with page-specific title and description. Ensure semantic HTML5 structure and proper heading hierarchy. Add alt attributes to all images."
+        },
+        {
+          "path": "frontend/src/pages/About.tsx",
+          "operation": "modify",
+          "description": "Add MetaTags component with page-specific title and description. Ensure semantic HTML5 structure and proper heading hierarchy. Add alt attributes to all images."
+        },
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "modify",
+          "description": "Add MetaTags component with page-specific title and description. Ensure semantic HTML5 structure and proper heading hierarchy."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Configure responsive breakpoints using Tailwind utilities for mobile (<768px), tablet (768-1024px), and desktop (>1024px). Ensure touch-friendly tap targets for mobile interactions."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Implement code splitting for route components using React.lazy() and Suspense. Configure lazy loading for improved performance. Ensure LoadingSpinner displays during code splitting."
+        }
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "summary": "Scaffold future-ready architecture with placeholders for user login, dashboard, and subscription integration",
+      "acceptanceCriteria": [
+        "Authentication hook or context created with placeholder logic",
+        "Dashboard route defined with basic layout structure",
+        "Subscription/payment integration points identified in codebase",
+        "Architecture allows easy expansion when features are needed",
+        "Documentation comments explain integration points"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/contexts/AuthContext.tsx",
+          "operation": "create",
+          "description": "Create authentication context with placeholder logic for future user login system. Define interface for authentication state (user, isAuthenticated, login, logout). Reference backend authenticateUser method from backend interface for future implementation. Include documentation comments explaining integration points."
+        },
+        {
+          "path": "frontend/src/hooks/useAuth.ts",
+          "operation": "create",
+          "description": "Create useAuth hook that consumes AuthContext and provides authentication state and methods to components. Include placeholder implementation ready for expansion."
+        },
+        {
+          "path": "frontend/src/pages/Dashboard.tsx",
+          "operation": "create",
+          "description": "Create Dashboard page with basic layout structure ready for future expansion. Include placeholder sections for user profile, subscription status, and product access. Add documentation comments for future development."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Dashboard page at '/dashboard' path. Wrap with AuthContext provider at app root level for future authentication functionality."
+        },
+        {
+          "path": "frontend/src/utils/subscriptionHelpers.ts",
+          "operation": "create",
+          "description": "Create subscription helper utilities identifying integration points for future payment processing. Reference backend manageSubscription method from backend interface. Include documentation comments explaining where to integrate payment provider (Stripe, etc.)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "summary": "Write premium, benefit-focused marketing copy for all pages with strong headlines, service descriptions, product messaging, and strategic CTAs",
+      "acceptanceCriteria": [
+        "Home page has compelling headline and vision statement",
+        "Service descriptions focus on benefits and outcomes, not just features",
+        "Auto Apply Jobs with AI copy emphasizes value for job seekers",
+        "Coming soon products have credible, exciting teaser copy",
+        "CTAs appear strategically throughout site with clear action verbs",
+        "Copy maintains business-professional, global tone",
+        "All text is conversion-focused and avoids generic phrases"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/content/copyData.ts",
+          "operation": "create",
+          "description": "Create centralized copy data file containing premium, benefit-focused marketing copy for all pages. Include strong headline and vision statement for Home page. Write clear, benefit-led service descriptions for all 4 services. Create product messaging for Auto Apply Jobs with AI emphasizing value for job seekers. Write credible, exciting teaser copy for coming soon products. Define CTA text variations (Request Quote, Book Call, Get Started, Early Access). Maintain business-professional, global tone. Avoid generic phrases and focus on conversion-oriented language."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import and integrate copy from copyData.ts into Home page components (HomeHero3D, ServicesGrid, ProductShowcase, TrustSection, CTASection). Ensure strong headline and vision statement are prominently displayed."
+        },
+        {
+          "path": "frontend/src/pages/Services.tsx",
+          "operation": "modify",
+          "description": "Import and integrate service descriptions from copyData.ts. Ensure each service block focuses on benefits and outcomes with conversion-oriented language."
+        },
+        {
+          "path": "frontend/src/pages/Products.tsx",
+          "operation": "modify",
+          "description": "Import and integrate product messaging from copyData.ts. Ensure Auto Apply Jobs with AI copy emphasizes value and coming soon products have credible teasers."
+        },
+        {
+          "path": "frontend/src/pages/About.tsx",
+          "operation": "modify",
+          "description": "Import and integrate About page copy from copyData.ts including company background, vision/mission statements, and founder message with professional tone."
+        }
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "summary": "Implement professional naming conventions with clean component names, organized file structure, and consistent CSS class naming",
+      "acceptanceCriteria": [
+        "Component names follow PascalCase convention (e.g., HomeHero3D, ServicesGrid)",
+        "File names match component names with .tsx extension",
+        "Folder structure organized: /components/sections for page sections, /components/ui for reusable UI, /lib for utilities, /styles for global styles",
+        "CSS classes use consistent naming pattern (BEM, camelCase, or kebab-case)",
+        "No random or unclear naming in codebase"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/README.md",
+          "operation": "create",
+          "description": "Create documentation file explaining component organization and naming conventions. Define folder structure rules: /components/sections for page sections (HomeHero3D, ServicesGrid, ProductShowcase, TrustSection, CTASection, FooterLinks, ContactForm, ProcessTimeline, ComingSoonProduct), /components/ui for reusable UI components (PrimaryCTA, AnimatedCard, InteractiveProductCard, FloatingPanel, AnimatedIcon, LoadingSpinner, PageTransition), /components/layout for layout components (MetaTags). Specify PascalCase naming for components and consistent CSS class naming pattern."
+        }
+      ]
+    }
+  ]
+}
